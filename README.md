@@ -5,7 +5,7 @@ Adam Bayati, University of Lausanne, Advanced Data Analytics, 2026
 **Question:** can three simple indicators of market stress (volatility, the slope of the yield curve and the change in the credit spread) signal a crisis of the US stock market within the next 12 months?
 
 - Report: [paper.pdf](paper.pdf)
-- Video: [slides_video_ADA.mp4](slides_video_ADA.mp4)
+- Video: [recording.mp4](recording.mp4)
 
 ## Data
 
